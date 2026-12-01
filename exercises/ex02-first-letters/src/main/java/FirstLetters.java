@@ -26,6 +26,15 @@ public class FirstLetters {
      */
     public static String firstLetters(String words) {
         // TODO: complete
-        return "";
+        StringBuilder compiled_characters = new StringBuilder();
+        for (int i = 0; i < words.length(); i++) {
+            if (i == 0) {
+                compiled_characters.append(words.charAt(0));
+            }
+            else if (words.charAt(i) == ' ') {
+                compiled_characters.append(words.charAt(i + 1));
+            }
+        }
+        return compiled_characters.toString();
     }
 }
